@@ -2,6 +2,10 @@ pipeline {
 
 	agent any
 
+	tools {
+		nodejs 'Node Js'
+	}
+
 	stages {
 	
 		stage("Clean Install"){
@@ -12,7 +16,7 @@ pipeline {
 
 		stage("build"){
 			steps{
-				sh "npm build"
+				sh "npm run build"
 			}
 		}
 
